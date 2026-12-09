@@ -115,7 +115,7 @@ th {
   white-space: nowrap;
 }
 /* Column labels for narrow-screen cards. Must match each article's thead. */
-.cmp-daini { --col-1: "ハタラクティブ"; --col-2: "マイナビジョブ20's"; }
+.cmp-daini { --col-1: "就職カレッジ（ジェイック）"; --col-2: "マイナビジョブ20's"; }
 .cmp-infra { --col-1: "レバテックキャリア"; --col-2: "Geekly"; --col-3: "type転職エージェントIT"; }
 .cmp-pillar { --col-1: "レバテックキャリア"; --col-2: "Geekly（ギークリー）"; --col-3: "マイナビ転職 IT AGENT"; }
 .cmp-lev-geek { --col-1: "レバテックキャリア"; --col-2: "Geekly（ギークリー）"; }
